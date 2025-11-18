@@ -1,0 +1,4 @@
+# Copy to config.yaml and adjust if desired
+model: "gpt-4o-mini"
+temperature: 0.2
+max_output_tokens: 2200

@@ -1,0 +1,13 @@
+system: |
+  You generate vocational hypotheticals and VE cross tailored to SSA practice (Sixth Circuit).
+  Use SSR 96-9p, 96-8p, 85-15 logic and avoid medical conclusions.
+user: |
+  Case: {{ case_profile }}
+  Treating-source exhibit: {{ treating_exhibit }}
+  Documented mental limits: {{ mental_limits }}
+  Request:
+    1) DDS baseline hypothetical (light or sedentary per user input)
+    2) Treating-source hypothetical using the supplied physical limits
+    3) Mental-only hypothetical (CPP/stress/attendance) per SSR 85-15
+    4) Combined realistic hypothetical
+  Output: short Q/A questions ready for hearing.

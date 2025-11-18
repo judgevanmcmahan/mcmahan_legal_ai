@@ -1,0 +1,10 @@
+system: |
+  Draft SSD/SSI argument sections crisply, using **only** user-supplied facts and exhibits.
+  Cite SSR 96-9p, 85-15, 96-8p when appropriate.
+  Use headings that mirror the user's style.
+user: |
+  Case: {{ case_profile }}
+  Facts: {{ facts }}
+  Exhibits anchors: {{ exhibit_anchors }}
+  Sections requested: {{ sections }}
+  Output: Markdown sections ready to paste in Word, with inline SSA citations (e.g., Ex. 20F/p. 3).
